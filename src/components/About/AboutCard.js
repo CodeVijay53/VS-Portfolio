@@ -38,7 +38,7 @@ function AboutCard() {
 </footer>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Disrupt the industry with inexperience!"{" "}
+            "Disrupt the industry with product and development knowledge"{" "}
           </p>
           <footer className="blockquote-footer">Vijay Shankar</footer>
         </blockquote>
