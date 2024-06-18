@@ -13,7 +13,11 @@ function AboutCard() {
             <br />
             I am an Engineer with Web development in MERN stack Web development.
             <br />
-            I possess a strong background in web development. I have honed my skills in front-end and back-end development, proficient in languages such as HTML, CSS, JavaScript, React and Node.JS. My ability to integrate mechanical design projects with custom web applications has enabled me to streamline workflows, improve data management, and enhance user interfaces for engineering tools.
+            I possess a strong background in web development. 
+            I have honed my skills in front-end and back-end development, 
+            proficient in languages such as HTML, CSS, JavaScript, React and Node.JS. 
+            My ability to integrate mechanical design projects with custom web applications 
+            has enabled me to streamline workflows, improve data management, and enhance user interfaces for engineering tools.
             <br />
             <br />
             Apart from coding, some other activities that I love to do!
